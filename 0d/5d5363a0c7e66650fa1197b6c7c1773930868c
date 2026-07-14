@@ -1,0 +1,20 @@
+README.md
+  s_e22ec95d96516b::t_b502a33ba7254a 1,3,7,9,11-13,15-20
+  s_e22ec95d96516b::t_03ed0c2fbaeb11 21-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.13",
+  "base_commit_sha": "0d5d5363a0c7e66650fa1197b6c7c1773930868c",
+  "prompts": {},
+  "sessions": {
+    "s_e22ec95d96516b": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "438e95e1-dd54-459e-b1d7-80284539d756",
+        "model": "gpt-4.1"
+      },
+      "human_author": "Salwa Kazmi <salwakazmi1505@email.com>"
+    }
+  }
+}
