@@ -1,17 +1,27 @@
-# mobile
+## NURA — Mobile (Flutter)
 
-A new Flutter project.
+This folder contains the Flutter mobile/web frontend for the NURA project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is a starting point for the NURA Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+Recommended commands:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```powershell
+# get dependencies
+flutter pub get
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# run on Chrome
+flutter run -d chrome
+
+# run on Android emulator or device
+flutter run -d <device-id>
+```
+
+Resources:
+
+- Learn Flutter: https://docs.flutter.dev/get-started/learn-flutter
+- Flutter codelab: https://docs.flutter.dev/get-started/codelab
+
+For full project details see the repository root.
