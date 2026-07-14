@@ -1,0 +1,219 @@
+.gitignore
+  s_e22ec95d96516b::t_8e54429df19708 1-45
+.metadata
+  s_e22ec95d96516b::t_e38ea75bf415d6 1-45
+README.md
+  s_e22ec95d96516b::t_bffc0b9114ef5c 1-17
+analysis_options.yaml
+  s_e22ec95d96516b::t_a5f91b2b8380da 1-28
+android/.gitignore
+  s_e22ec95d96516b::t_9b548e4f8fc9b3 1-14
+android/app/build.gradle.kts
+  s_e22ec95d96516b::t_db5ce4de449b1f 1-45
+android/app/src/debug/AndroidManifest.xml
+  s_e22ec95d96516b::t_a44bd41a945d70 1-7
+android/app/src/main/AndroidManifest.xml
+  s_e22ec95d96516b::t_982bd87a936401 1-45
+android/app/src/main/kotlin/com/example/mobile/MainActivity.kt
+  s_e22ec95d96516b::t_3236abaadb8526 1-5
+android/app/src/main/res/drawable-v21/launch_background.xml
+  s_e22ec95d96516b::t_39ff081db12457 1-12
+android/app/src/main/res/drawable/launch_background.xml
+  s_e22ec95d96516b::t_1fd5500c31bae2 1-12
+android/app/src/main/res/values-night/styles.xml
+  s_e22ec95d96516b::t_86850b3d947547 1-18
+android/app/src/main/res/values/styles.xml
+  s_e22ec95d96516b::t_e1b17693dedee5 1-18
+android/app/src/profile/AndroidManifest.xml
+  s_e22ec95d96516b::t_38d2efb236994a 1-7
+android/build.gradle.kts
+  s_e22ec95d96516b::t_ff6983259c1c03 1-24
+android/gradle.properties
+  s_e22ec95d96516b::t_a9c16445cbbe9b 1-8
+android/gradle/wrapper/gradle-wrapper.properties
+  s_e22ec95d96516b::t_d8c64dbedc185c 1-5
+android/settings.gradle.kts
+  s_e22ec95d96516b::t_9fea4aced5ff1d 1-26
+ios/.gitignore
+  s_e22ec95d96516b::t_932da05f53ce57 1-34
+ios/Flutter/AppFrameworkInfo.plist
+  s_e22ec95d96516b::t_34dbe49373a235 1-24
+ios/Flutter/Debug.xcconfig
+  s_e22ec95d96516b::t_a2cff2b0977266 1
+ios/Flutter/Release.xcconfig
+  s_e22ec95d96516b::t_4032b59d9f8e56 1
+ios/Runner.xcodeproj/project.pbxproj
+  s_e22ec95d96516b::t_db36ceec95840c 1-644
+ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+  s_e22ec95d96516b::t_25437a5f5bd3ca 1-7
+ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  s_e22ec95d96516b::t_3be043ea258926 1-8
+ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+  s_e22ec95d96516b::t_382facdef8810c 1-8
+ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+  s_e22ec95d96516b::t_cef83db412cc48 1-119
+ios/Runner.xcworkspace/contents.xcworkspacedata
+  s_e22ec95d96516b::t_85079d3cc8f98a 1-7
+ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  s_e22ec95d96516b::t_de32ec82f9f5fb 1-8
+ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+  s_e22ec95d96516b::t_38d71d308058e7 1-8
+ios/Runner/AppDelegate.swift
+  s_e22ec95d96516b::t_123d712f99c864 1-16
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+  s_e22ec95d96516b::t_8dac2a0ef88616 1-122
+ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+  s_e22ec95d96516b::t_ceb1633696429f 1-23
+ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+  s_e22ec95d96516b::t_bd84ea5bbe8b1e 1-5
+ios/Runner/Base.lproj/LaunchScreen.storyboard
+  s_e22ec95d96516b::t_ec3447f90671e0 1-37
+ios/Runner/Base.lproj/Main.storyboard
+  s_e22ec95d96516b::t_b3e83b44138b3f 1-26
+ios/Runner/Info.plist
+  s_e22ec95d96516b::t_8e1fb5a0430b98 1-70
+ios/Runner/Runner-Bridging-Header.h
+  s_e22ec95d96516b::t_85ef251d688178 1
+ios/Runner/SceneDelegate.swift
+  s_e22ec95d96516b::t_0e8dca31f89a91 1-6
+ios/RunnerTests/RunnerTests.swift
+  s_e22ec95d96516b::t_8524baec32134d 1-12
+lib/config/theme/app_theme.dart
+  s_e22ec95d96516b::t_767b447c1b373f 1-70
+lib/features/ai_chat/ai_chat_screen.dart
+  s_e22ec95d96516b::t_475d53d0a76959 1-192
+lib/features/health_history/health_history_screen.dart
+  s_e22ec95d96516b::t_89dabaa6d6b0e5 1-109
+lib/features/reports/reports_screen.dart
+  s_e22ec95d96516b::t_887f2607140519 1-170
+lib/main.dart
+  s_e22ec95d96516b::t_a2aadd1f97680a 1-22
+lib/services/voice_assistant_io.dart
+  s_e22ec95d96516b::t_0c1a335343f156 1-57
+lib/services/voice_assistant_web.dart
+  s_e22ec95d96516b::t_3e32205d1656a9 1-33
+lib/shared/widgets/animated_chat_bubble.dart
+  s_e22ec95d96516b::t_28cc7ee4ce3b26 1-44
+linux/.gitignore
+  s_e22ec95d96516b::t_51608d175e98b8 1
+linux/CMakeLists.txt
+  s_e22ec95d96516b::t_b82c8578c99dbf 1-128
+linux/flutter/CMakeLists.txt
+  s_e22ec95d96516b::t_68d7c2151c8a64 1-88
+linux/flutter/generated_plugin_registrant.cc
+  s_e22ec95d96516b::t_223f5f1b49b49d 1-11
+linux/flutter/generated_plugin_registrant.h
+  s_e22ec95d96516b::t_d46d6306e557e2 1-15
+linux/flutter/generated_plugins.cmake
+  s_e22ec95d96516b::t_b3ee05a8967aba 1-23
+linux/runner/CMakeLists.txt
+  s_e22ec95d96516b::t_f66874aba7802a 1-26
+linux/runner/main.cc
+  s_e22ec95d96516b::t_bf8100295d12b7 1-6
+linux/runner/my_application.cc
+  s_e22ec95d96516b::t_dbe7f8e0e736eb 1-148
+linux/runner/my_application.h
+  s_e22ec95d96516b::t_b7f96925611133 1-21
+macos/.gitignore
+  s_e22ec95d96516b::t_b73d4ad9896894 1-7
+macos/Flutter/Flutter-Debug.xcconfig
+  s_e22ec95d96516b::t_50bfb7684bad8e 1
+macos/Flutter/Flutter-Release.xcconfig
+  s_e22ec95d96516b::t_4f52ef7a54fc6e 1
+macos/Flutter/GeneratedPluginRegistrant.swift
+  s_e22ec95d96516b::t_15dab1437fab03 1-16
+macos/Runner.xcodeproj/project.pbxproj
+  s_e22ec95d96516b::t_5b5d3e6231242a 1-729
+macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  s_e22ec95d96516b::t_ca532a111d4d0e 1-8
+macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+  s_e22ec95d96516b::t_131b1cb19b4484 1-117
+macos/Runner.xcworkspace/contents.xcworkspacedata
+  s_e22ec95d96516b::t_dde4a82fa43ae2 1-7
+macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  s_e22ec95d96516b::t_9e09facac04da9 1-8
+macos/Runner/AppDelegate.swift
+  s_e22ec95d96516b::t_7457655dde6eaf 1-13
+macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+  s_e22ec95d96516b::t_575ae5167d0898 1-68
+macos/Runner/Base.lproj/MainMenu.xib
+  s_e22ec95d96516b::t_545174f260a918 1-343
+macos/Runner/Configs/AppInfo.xcconfig
+  s_e22ec95d96516b::t_a8bf165ea83e26 1-14
+macos/Runner/Configs/Debug.xcconfig
+  s_e22ec95d96516b::t_4c0d544e52f17d 1-2
+macos/Runner/Configs/Release.xcconfig
+  s_e22ec95d96516b::t_708279983eba55 1-2
+macos/Runner/Configs/Warnings.xcconfig
+  s_e22ec95d96516b::t_2519bbdf151ffd 1-13
+macos/Runner/DebugProfile.entitlements
+  s_e22ec95d96516b::t_7fa5429d7baed4 1-12
+macos/Runner/Info.plist
+  s_e22ec95d96516b::t_82c30bafd9d649 1-32
+macos/Runner/MainFlutterWindow.swift
+  s_e22ec95d96516b::t_e850c613fb2653 1-15
+macos/Runner/Release.entitlements
+  s_e22ec95d96516b::t_71f0f028df69ee 1-8
+macos/RunnerTests/RunnerTests.swift
+  s_e22ec95d96516b::t_32e7658d5de086 1-12
+pubspec.lock
+  s_e22ec95d96516b::t_1e66b66523eac9 1-410
+pubspec.yaml
+  s_e22ec95d96516b::t_86e0cafabeedd4 1-94
+test/widget_test.dart
+  s_e22ec95d96516b::t_0b0069b34665e6 1-13
+web/index.html
+  s_e22ec95d96516b::t_945485a8a45578 1-46
+web/manifest.json
+  s_e22ec95d96516b::t_f6b93cea53ccde 1-35
+windows/.gitignore
+  s_e22ec95d96516b::t_33c40c24f79ce6 1-17
+windows/CMakeLists.txt
+  s_e22ec95d96516b::t_9f64e0e86ab029 1-108
+windows/flutter/CMakeLists.txt
+  s_e22ec95d96516b::t_3bc546698bbf88 1-109
+windows/flutter/generated_plugin_registrant.cc
+  s_e22ec95d96516b::t_cc8a40fac9ed8d 1-17
+windows/flutter/generated_plugin_registrant.h
+  s_e22ec95d96516b::t_8932bafc87edb6 1-15
+windows/flutter/generated_plugins.cmake
+  s_e22ec95d96516b::t_82d5dcf5b92f03 1-25
+windows/runner/CMakeLists.txt
+  s_e22ec95d96516b::t_cf94b2196e32d5 1-40
+windows/runner/Runner.rc
+  s_e22ec95d96516b::t_0f22ff0a7a9e73 1-121
+windows/runner/flutter_window.cpp
+  s_e22ec95d96516b::t_ee39caaec687df 1-71
+windows/runner/flutter_window.h
+  s_e22ec95d96516b::t_5260f42c3a1533 1-33
+windows/runner/main.cpp
+  s_e22ec95d96516b::t_9ff479fd62885d 1-43
+windows/runner/resource.h
+  s_e22ec95d96516b::t_f0e8709b12be34 1-16
+windows/runner/runner.exe.manifest
+  s_e22ec95d96516b::t_395f0e33f071a3 1-14
+windows/runner/utils.cpp
+  s_e22ec95d96516b::t_b3e5e23cec3c3e 1-69
+windows/runner/utils.h
+  s_e22ec95d96516b::t_245e4673508d7e 1-19
+windows/runner/win32_window.cpp
+  s_e22ec95d96516b::t_bb4077ab84d293 1-288
+windows/runner/win32_window.h
+  s_e22ec95d96516b::t_8d147d228de6ef 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.13",
+  "base_commit_sha": "65b77b4295f9b0b7c8ce65e64ea0fe9c236f2160",
+  "prompts": {},
+  "sessions": {
+    "s_e22ec95d96516b": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "438e95e1-dd54-459e-b1d7-80284539d756",
+        "model": "gpt-4.1"
+      },
+      "human_author": "Salwa Kazmi <salwakazmi1505@email.com>"
+    }
+  }
+}
